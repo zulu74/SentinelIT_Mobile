@@ -1,0 +1,10 @@
+{
+  "com.example.flashlight": ["android.permission.CAMERA", "android.permission.INTERNET"],
+  "com.example.vpnfree": [
+    "android.permission.INTERNET",
+    "android.permission.SYSTEM_ALERT_WINDOW",
+    "android.permission.BIND_ACCESSIBILITY_SERVICE",
+    "android.permission.ACCESS_FINE_LOCATION"
+  ],
+  "com.example.notes": ["android.permission.INTERNET"]
+}
