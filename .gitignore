@@ -32,3 +32,24 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# secrets: never commit
+.env
+*.env
+*service-key*.json
+*serviceAccount*.json
+google-services.json
+GoogleService-Info.plist
+*.keystore
+*.jks
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.coverage
+.pytest_cache/
+.ruff_cache/
+.buildozer/
+bin/
